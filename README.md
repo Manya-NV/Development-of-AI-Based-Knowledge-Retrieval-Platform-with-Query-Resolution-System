@@ -420,4 +420,6 @@ The following table presents the deliverables completed and verified during the 
 ## 🎥 Project Demonstration
 
 [▶ Watch Project Demonstration](https://github.com/user-attachments/assets/be76a4c7-0cb7-44c6-ab08-8941aba3f49c)
+
+https://github.com/user-attachments/assets/be76a4c7-0cb7-44c6-ab08-8941aba3f49c
 **Note:** The technical values, model names, API routes, file names, formulas, commands, deployment URLs, and implementation details have been retained as supplied. The wording and explanations have been rewritten without intentionally changing their technical meaning.
