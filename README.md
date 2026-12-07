@@ -415,7 +415,7 @@ The following table presents the deliverables completed and verified during the 
 | **Milestone 3** | Clarification Agent, Conversation Memory Agent, Web Speech API voice input/output, and Response Transparency Panel | ✅ Completed & Verified |
 | **Milestone 4** | Knowledge Gap Analytics, report deletion functionality, low-confidence query logging (<0.40), automated unit testing, and cloud deployment | ✅ Completed & Verified |
 
----## 🎥 Project Demonstration
-https://github.com/Manya-NV/Development-of-AI-Based-Knowledge-Retrieval-Platform-with-Query-Resolution-System/blob/main/729720096-5301cc6d-8116-4b21-a7d3-5493535c8297.mp4
+## 🎥 Project Demonstration
 
+[▶ Watch Project Demonstration](https://github.com/Manya-NV/Development-of-AI-Based-Knowledge-Retrieval-Platform-with-Query-Resolution-System/blob/main/729720096-5301cc6d-8116-4b21-a7d3-5493535c8297.mp4)
 **Note:** The technical values, model names, API routes, file names, formulas, commands, deployment URLs, and implementation details have been retained as supplied. The wording and explanations have been rewritten without intentionally changing their technical meaning.
