@@ -1,7 +1,5 @@
 
 
-https://github.com/user-attachments/assets/be76a4c7-0cb7-44c6-ab08-8941aba3f49c
-
 # AI-Driven Intelligent Query Resolution Platform
 ### Infosys Internship Project • Comprehensive Enterprise Implementation Across Milestones 1–4
 
@@ -421,5 +419,5 @@ The following table presents the deliverables completed and verified during the 
 
 ## 🎥 Project Demonstration
 
-[▶ Watch Project Demonstration](https://github.com/Manya-NV/Development-of-AI-Based-Knowledge-Retrieval-Platform-with-Query-Resolution-System/blob/main/729720096-5301cc6d-8116-4b21-a7d3-5493535c8297.mp4)
+[▶ Watch Project Demonstration](https://github.com/user-attachments/assets/be76a4c7-0cb7-44c6-ab08-8941aba3f49c)
 **Note:** The technical values, model names, API routes, file names, formulas, commands, deployment URLs, and implementation details have been retained as supplied. The wording and explanations have been rewritten without intentionally changing their technical meaning.
