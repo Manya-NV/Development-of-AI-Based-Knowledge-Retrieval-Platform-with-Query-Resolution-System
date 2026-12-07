@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/be76a4c7-0cb7-44c6-ab08-8941aba3f49c
+
 # AI-Driven Intelligent Query Resolution Platform
 ### Infosys Internship Project • Comprehensive Enterprise Implementation Across Milestones 1–4
 
